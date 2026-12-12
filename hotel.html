@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GrandStay & Dine | Pure CSS Version</title>
+    <link rel="stylesheet" href="hotel.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">GrandStay <span>& Dine</span></div>
+        <div class="nav-links">
+            <a href="#about">Ambiance</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#menu">Menu</a>
+        </div>
+        <a href="#booking" class="btn-primary">Book Now</a>
+    </nav>
+
+    <!-- Hero -->
+    <header>
+        <div class="hero-content">
+            <h4 style="color: var(--gold); margin-bottom: 10px; letter-spacing: 2px;">Excellence in Hospitality</h4>
+            <h1>Luxury Redefined</h1>
+            <p>Experience world-class rooms, bespoke furniture, and an authentic dining experience tailored for royalty.</p>
+            <a href="#rooms" class="btn-primary">Explore Stay</a>
+        </div>
+    </header>
+
+    <!-- Interior Gallery -->
+    <section id="about">
+        <div class="section-title">
+            <h2>Interior & Architecture</h2>
+            <p>Premium Italian leather, solid mahogany, and custom lighting.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=800&q=80" alt="Lounge">
+                <div class="card-body">
+                    <div class="card-title">Royal Lounge</div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Custom leather seating & ambient chandeliers.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Dining">
+                <div class="card-body">
+                    <div class="card-title">Fine Dining Hall</div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Solid oak tables and ergonomic velvet seating.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Terrace">
+                <div class="card-body">
+                    <div class="card-title">Terrace Dining</div>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">Open-air dining with teakwood finishes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms -->
+    <section id="rooms" style="background: rgba(30, 41, 59, 0.3);">
+        <div class="section-title">
+            <h2>Luxury Accommodations</h2>
+            <p>Select from our thoughtfully designed rooms and suites.</p>
+        </div>
+        <div l̥ōclass="grid-2">
+            <div class="card" style="display: flex; flex-direction: column;">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80" alt="Deluxe Room">
+                <div class="card-body">
+                    <h3 class="card-title">Deluxe King Room</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem;">King-size bed, marble bathroom, and city skyline view.</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <span style="font-size: 1.5rem; color: var(--gold); font-weight: bold;">₹4,999<small style="color: gray; font-size: 1rem;">/night</small></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="rooms-grid">
+        <!-- Room 1 -->
+        <div class="room-card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=600&q=80" alt="Budget Single Bed">
+                <span class="badge badge-nonac">Non-AC</span>
+            </div>
+            <div class="card-body">
+                <h3>Budget Single Bed</h3>
+                <p>Clean single room with garden view, essential furniture, and free Wi-Fi.</p>
+                <div class="card-footer">
+                    <div class="price">₹1,200 <span>/ night</span></div>
+                    <a href="#booking" class="btn-select">Select Room</a>
+                </div>
+            </div>
+        </div>
+        <!-- Room 2 -->
+        <div class="room-card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=600&q=80" alt="Double Bed Non-AC">
+                <span class="badge badge-nonac">Non-AC</span>
+            </div>
+            <div class="card-body">
+                <h3>Standard Double Non-AC</h3>
+                <p>Spacious room designed for two guests featuring an attached private balcony.</p>
+                <div class="card-footer">
+                    <div class="price">₹1,800 <span>/ night</span></div>
+                    <a href="#booking" class="btn-select">Select Room</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room 3 -->
+        <div class="room-card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=600&q=80" alt="Classic AC Room">
+                <span class="badge badge-ac">AC Standard</span>
+            </div>
+            <div class="card-body">
+                <h3>Classic AC Room</h3>
+                <p>Climate control AC unit, comfortable Queen bed, and smart TV setup.</p>
+                <div class="card-footer">
+                    <div class="price">₹2,500 <span>/ night</span></div>
+                    <a href="#booking" class="btn-select">Select Room</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room 4 -->
+        <div class="room-card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=600&q=80" alt="Superior AC King">
+                <span class="badge badge-ac">AC Deluxe</span>
+            </div>
+            <div class="card-body">
+                <h3>Superior AC King Bed</h3>
+                <p>King-size plush mattress, modern dark wood interior, and personal mini-fridge.</p>
+                <div class="card-footer">
+                    <div class="price">₹3,400 <span>/ night</span></div>
+                    <a href="#booking" class="btn-select">Select Room</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room 5 -->
+        <div class="room-card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=600&q=80" alt="Family 4-Bed Non-AC">
+                <span class="badge badge-nonac">Non-AC Family</span>
+            </div>
+            <div class="card-body">
+                <h3>Family 4-Bed Non-AC</h3>
+                <p>Extra large room configured with 2 double beds ideal for groups or families.</p>
+                <div class="card-footer">
+                    <div class="price">₹2,800 <span>/ night</span></div>
+                    <a href="#booking" class="btn-select">Select Room</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room 6 -->
+        <div class="room-card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=600&q=80" alt="Executive Family Suite">
+                <span class="badge badge-ac">AC Family</span>
+            </div>
+            <div class="card-body">
+                <h3>Executive Family Suite</h3>
+                <p>2 connected AC bedrooms with a shared sitting lounge and premium furniture.</p>
+                <div class="card-footer">
+                    <div class="price">₹4,800 <span>/ night</span></div>
+                    <a href="#booking" class="btn-select">Select Room</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room 7 -->
+        <div class="room-card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=600&q=80" alt="Honeymoon Suite">
+                <span class="badge badge-ac">Luxury AC</span>
+            </div>
+            <div class="card-body">
+                <h3>Honeymoon Suite</h3>
+                <p>Includes private jacuzzi tub, high-floor city views, and ambient mood lighting.</p>
+                <div class="card-footer">
+                    <div class="price">₹6,500 <span>/ night</span></div>
+                    <a href="#booking" class="btn-select">Select Room</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room 8 -->
+        <div class="room-card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=600&q=80" alt="Presidential Suite">
+                <span class="badge badge-ac">Luxury AC</span>
+            </div>
+            <div class="card-body">
+                <h3>Presidential Royal Suite</h3>
+                <p>Master bedroom, separate private dining room, and 24/7 dedicated butler service.</p>
+                <div class="card-footer">
+                    <div class="price">₹9,999 <span>/ night</span></div>
+                    <a href="#booking" class="btn-select">Select Room</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room 9 -->
+        <div class="room-card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=80" alt="Shared Dormitory">
+                <span class="badge badge-nonac">Non-AC Dorm</span>
+            </div>
+            <div class="card-body">
+                <h3>4-Bed Shared Dormitory</h3>
+                <p>Individual security lockers, shared clean bathroom, best option for solo travelers.</p>
+                <div class="card-footer">
+                    <div class="price">₹750 <span>/ bed</span></div>
+                    <a href="#booking" class="btn-select">Select Room</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Room 10 -->
+        <div class="room-card">
+            <div class="card-image">
+                <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=600&q=80" alt="Business Workstation">
+                <span class="badge badge-ac">AC Business</span>
+            </div>
+            <div class="card-body">
+                <h3>Business Workstation Room</h3>
+                <p>Dedicated ergonomic workstation, high-speed ethernet port, and soundproof walling.</p>
+                <div class="card-footer">
+                    <div class="price">₹3,900 <span>/ night</span></div>
+                    <a href="#booking" class="btn-select">Select Room</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- Menu Section (Static CSS Design) -->
+    <section id="menu">
+        <div class="section-title">
+            <h2>Restaurant Menu</h2>
+            <p>Choose your preferred portion variant.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=600&q=80" alt="Dish">
+                <div class="card-body">
+                    <h3 class="card-title" style="color: white;">Paneer Butter Masala</h3>
+                    <p style="color: var(--text-muted); font-size: 0.85rem;">Rich cottage cheese gravy in makhani sauce.</p>
+                    
+                    <div class="portions">
+                        <div class="portion-box">Quarter <span>₹180</span></div>
+                        <div class="portion-box">Half <span>₹280</span></div>
+                        <div class="portion-box" style="border-color: var(--gold);">Full <span>₹450</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Restaurant Menu Section Start -->
+<section id="menu" class="menu-section">
+    <div class="menu-header">
+        <h2>Grand Gourmet Menu</h2>
+        <p>Explore our delicacies prepared by world-class chefs. Select your portion size (Quarter / Half / Full).</p>
+    </div>
+
+    <div class="menu-container">
+        
+        <!-- Category 1: Starters -->
+        <div class="menu-category">
+            <h3 class="category-title">🥗 Starters & Appetizers</h3>
+            <div class="table-wrapper">
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Dish</th>
+                            <th>Name & Description</th>
+                            <th>Type</th>
+                            <th>Quarter</th>
+                            <th>Half</th>
+                            <th>Full</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="dish-img-td">
+                                <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=200&q=80" alt="Paneer Tikka" class="dish-thumb">
+                            </td>
+                            <td>
+                                <strong>Paneer Tikka Grill</strong>
+                                <p class="dish-desc">Cottage cheese marinated in spices & grilled in tandoor.</p>
+                            </td>
+                            <td><span class="veg-badge">Veg</span></td>
+                            <td class="price-col">₹110</td>
+                            <td class="price-col">₹180</td>
+                            <td class="price-col highlight">₹320</td>
+                        </tr>
+                        <tr>
+                            <td class="dish-img-td">
+                                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=200&q=80" alt="Samosa Kebab" class="dish-thumb">
+                            </td>
+                            <td>
+                                <strong>Veg Hara Bhara Kebab</strong>
+                                <p class="dish-desc">Spinach and green pea patties fried to crisp perfection.</p>
+                            </td>
+                            <td><span class="veg-badge">Veg</span></td>
+                            <td class="price-col">₹90</td>
+                            <td class="price-col">₹150</td>
+                            <td class="price-col highlight">₹260</td>
+                        </tr>
+                        <tr>
+                            <td class="dish-img-td">
+                                <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=200&q=80" alt="Chicken Malai Tikka" class="dish-thumb">
+                            </td>
+                            <td>
+                                <strong>Chicken Malai Tikka</strong>
+                                <p class="dish-desc">Tender chicken pieces marinated in cream and cashew paste.</p>
+                            </td>
+                            <td><span class="nonveg-badge">Non-Veg</span></td>
+                            <td class="price-col">₹140</td>
+                            <td class="price-col">₹240</td>
+                            <td class="price-col highlight">₹420</td>
+                        </tr>
+                        <tr>
+                            <td class="dish-img-td">
+                                <img src="https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?auto=format&fit=crop&w=200&q=80" alt="Tandoori Chicken" class="dish-thumb">
+                            </td>
+                            <td>
+                                <strong>Tandoori Chicken Special</strong>
+                                <p class="dish-desc">Classic roasted chicken marinated in yogurt and Indian spices.</p>
+                            </td>
+                            <td><span class="nonveg-badge">Non-Veg</span></td>
+                            <td class="price-col">₹150</td>
+                            <td class="price-col">₹260</td>
+                            <td class="price-col highlight">₹460</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Category 2: Main Course -->
+        <div class="menu-category">
+            <h3 class="category-title">🍲 Main Course Curries</h3>
+            <div class="table-wrapper">
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Dish</th>
+                            <th>Name & Description</th>
+                            <th>Type</th>
+                            <th>Quarter</th>
+                            <th>Half</th>
+                            <th>Full</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="dish-img-td">
+                                <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=200&q=80" alt="Paneer Butter Masala" class="dish-thumb">
+                            </td>
+                            <td>
+                                <strong>Paneer Butter Masala</strong>
+                                <p class="dish-desc">Rich and creamy tomato-butter gravy with fresh cottage cheese.</p>
+                            </td>
+                            <td><span class="veg-badge">Veg</span></td>
+                            <td class="price-col">₹120</td>
+                            <td class="price-col">₹210</td>
+                            <td class="price-col highlight">₹360</td>
+                        </tr>
+                        <tr>
+                            <td class="dish-img-td">
+                                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=200&q=80" alt="Dal Makhani" class="dish-thumb">
+                            </td>
+                            <td>
+                                <strong>Dal Makhani Slow-Cooked</strong>
+                                <p class="dish-desc">Overnight simmered black lentils loaded with butter & cream.</p>
+                            </td>
+                            <td><span class="veg-badge">Veg</span></td>
+                            <td class="price-col">₹95</td>
+                            <td class="price-col">₹160</td>
+                            <td class="price-col highlight">₹280</td>
+                        </tr>
+                        <tr>
+                            <td class="dish-img-td">
+                                <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=200&q=80" alt="Butter Chicken" class="dish-thumb">
+                            </td>
+                            <td>
+                                <strong>Butter Chicken Royal</strong>
+                                <p class="dish-desc">Traditional tandoori chicken cooked in aromatic butter gravy.</p>
+                            </td>
+                            <td><span class="nonveg-badge">Non-Veg</span></td>
+                            <td class="price-col">₹160</td>
+                            <td class="price-col">₹290</td>
+                            <td class="price-col highlight">₹520</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Category 3: Rice & Biryani -->
+        <div class="menu-category">
+            <h3 class="category-title">🍚 Rice & Biryani</h3>
+            <div class="table-wrapper">
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Dish</th>
+                            <th>Name & Description</th>
+                            <th>Type</th>
+                            <th>Quarter</th>
+                            <th>Half</th>
+                            <th>Full</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="dish-img-td">
+                                <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=200&q=80" alt="Biryani" class="dish-thumb">
+                            </td>
+                            <td>
+                                <strong>Chicken Hyderabadi Biryani</strong>
+                                <p class="dish-desc">Aromatic layered rice cooked on dum with marinated chicken.</p>
+                            </td>
+                            <td><span class="nonveg-badge">Non-Veg</span></td>
+                            <td class="price-col">₹130</td>
+                            <td class="price-col">₹230</td>
+                            <td class="price-col highlight">₹410</td>
+                        </tr>
+                        <tr>
+                            <td class="dish-img-td">
+                                <img src="https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?auto=format&fit=crop&w=200&q=80" alt="Veg Biryani" class="dish-thumb">
+                            </td>
+                            <td>
+                                <strong>Veg Dum Biryani</strong>
+                                <p class="dish-desc">Basmati rice cooked with mixed veggies and saffron flavors.</p>
+                            </td>
+                            <td><span class="veg-badge">Veg</span></td>
+                            <td class="price-col">₹90</td>
+                            <td class="price-col">₹160</td>
+                            <td class="price-col highlight">₹270</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Category 4: Desserts -->
+        <div class="menu-category">
+            <h3 class="category-title">🍨 Desserts & Drinks</h3>
+            <div class="table-wrapper">
+                <table class="menu-table">
+                    <thead>
+                        <tr>
+                            <th>Item</th>
+                            <th>Name & Description</th>
+                            <th>Type</th>
+                            <th colspan="3" class="text-center">Price / Portion</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="dish-img-td">
+                                <img src="https://images.unsplash.com/photo-1605197586548-0de3334701b1?auto=format&fit=crop&w=200&q=80" alt="Gulab Jamun" class="dish-thumb">
+                            </td>
+                            <td>
+                                <strong>Gulab Jamun (2 Pcs)</strong>
+                                <p class="dish-desc">Warm milk dumplings dipped in rose-cardamom syrup.</p>
+                            </td>
+                            <td><span class="veg-badge">Sweet</span></td>
+                            <td colspan="3" class="text-center highlight">₹90</td>
+                        </tr>
+                        <tr>
+                            <td class="dish-img-td">
+                                <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=200&q=80" alt="Cold Coffee" class="dish-thumb">
+                            </td>
+                            <td>
+                                <strong>Cold Coffee with Ice Cream</strong>
+                                <p class="dish-desc">Rich blended coffee topped with dark vanilla scoop.</p>
+                            </td>
+                            <td><span class="veg-badge">Drink</span></td>
+                            <td colspan="3" class="text-center highlight">₹140</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+<!-- Restaurant Menu Section End -->
+    </section>
+    <!-- Booking Form -->
+    <section id="booking" style="background: rgba(30, 41, 59, 0.3);">
+        <div class="booking-container">
+            <div class="section-title" style="margin-bottom: 2rem;">
+                <h2>Reservation Form</h2>
+            </div>
+            <form action="#" method="POST">
+                <div class="grid-2" style="gap: 1rem;">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" placeholder="Enter phone number" required>
+                    </div>
+                </div>
+                <div class="grid-2" style="gap: 1rem;">
+                    <div class="form-group">
+                        <label>Booking Type</label>
+                        <select>
+                            <option>Room Booking</option>
+                            <option>Food Order / Table</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%; padding: 1rem; margin-top: 1rem; font-size: 1.1rem;">Confirm Request</button>
+            </form>
+        </div>
+        <!-- Check-in & Check-out Date & Time Fields Start -->
+<div class="form-row">
+    <!-- Check-in Group -->
+    <div class="form-group">
+        <label for="checkin_date">Check-in Date & Time</label>
+        <div class="datetime-inputs">
+            <input type="date" id="checkin_date" name="checkin_date" required>
+            <input type="time" id="checkin_time" name="checkin_time" required>
+        </div>
+    </div>
+
+    <!-- Check-out Group -->
+    <div class="form-group">
+        <label for="checkout_date">Check-out Date & Time</label>
+        <div class="datetime-inputs">
+            <input type="date" id="checkout_date" name="checkout_date" required>
+            <input type="time" id="checkout_time" name="checkout_time" required>
+        </div>
+    </div>
+</div>
+<!-- Check-in & Check-out Date & Time Fields End -->
+    </section>
+<!-- Location Section Start -->
+<section id="location" class="location-section">
+    <div class="section-title">
+        <h2>Find Us & Contact</h2>
+        <p>Visit our hotel & restaurant or reach out for reservations.</p>
+    </div>
+
+    <div class="location-container">
+        <!-- Contact Info Box -->
+        <div class="info-card">
+            <h3>Contact Details</h3>
+            
+            <div class="info-item">
+                <span class="icon">📍</span>
+                <div>
+                    <strong>Address:</strong>
+                    <p>123 Luxury Avenue, Beach Road, Near City Center, Goa - 403001</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">📞</span>
+                <div>
+                    <strong>Phone:</strong>
+                    <p>+91 98765 43210 / +91 11 2345 6789</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">✉️</span>
+                <div>
+                    <strong>Email:</strong>
+                    <p>info@grandroyalhotel.com</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="icon">⏰</span>
+                <div>
+                    <strong>Hours:</strong>
+                    <p>Reception: 24/7 | Restaurant: 7:00 AM - 11:00 PM</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d123013.10915226177!2d73.74311105000001!3d15.4989392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfea14bf729e2f%3A0x9599d056637841c1!2sPanaji%2C%20Goa!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                width="100%" 
+                height="350" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+</section>
+<!-- Location Section End -->
+
+<!-- Footer Section Start -->
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-about">
+            <h3>Grand Royal Hotel & Restaurant</h3>
+            <p>Providing top-notch hospitality, luxurious accommodation, and fine dining experience since 2015.</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#menu">Restaurant Menu</a></li>
+                <li><a href="#booking">Book Now</a></li>
+                <li><a href="#location">Location</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-social">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <a href="#" aria-label="Facebook">🌐 Facebook</a>
+                <a href="#" aria-label="Instagram">📸 Instagram</a>
+                <a href="#" aria-label="Twitter">🐦 Twitter</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Grand Royal Hotel & Restaurant. All Rights Reserved. | Designed with Khushvinder Singh❤️</p>
+    </div>
+</footer>
+<!-- Footer Section End -->
+</body>
+</html>
